@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0344-reverse-string) |
 | [0451-sort-characters-by-frequency](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0796-rotate-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Matrix
 |  |
 | ------- |
@@ -118,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0119-pascals-triangle-ii) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
