@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0451-sort-characters-by-frequency) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 ## Array
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
 | [0493-reverse-pairs](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0493-reverse-pairs) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
 |  |
