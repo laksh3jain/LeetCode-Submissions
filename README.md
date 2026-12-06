@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0048-rotate-image) |
+| [2485-find-the-pivot-integer](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/2485-find-the-pivot-integer) |
 ## Hash Table
 |  |
 | ------- |
@@ -157,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0493-reverse-pairs) |
+## Prefix Sum
+|  |
+| ------- |
+| [2485-find-the-pivot-integer](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/2485-find-the-pivot-integer) |
 <!---LeetCode Topics End-->
