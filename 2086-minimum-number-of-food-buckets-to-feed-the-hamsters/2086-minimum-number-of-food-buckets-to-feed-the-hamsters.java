@@ -2,8 +2,10 @@ class Solution {
     public int minimumBuckets(String hamsters) {
         char[] arr = hamsters.toCharArray();
         int len = arr.length;
-        if (len < 2 && arr[0] == 'H') return -1;
-        if (len < 2 && arr[0] == '.') return 0;
+        if (len < 2) {
+            if (arr[0] == 'H') return -1;
+            if (arr[0] == '.') return 0;
+        }
         int count = 0;
         for (int i = 0; i < len; i++) if (arr[i] == 'H') {
             if ((i == 0 || i == len - 2) && arr[i + 1] == 'H') return -1;
