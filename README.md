@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0704-binary-search) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2256-minimum-average-difference](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/2256-minimum-average-difference) |
 ## Two Pointers
 |  |
 | ------- |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0560-subarray-sum-equals-k) |
+| [2256-minimum-average-difference](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/2256-minimum-average-difference) |
 | [2485-find-the-pivot-integer](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/2485-find-the-pivot-integer) |
 ## Union-Find
 |  |
