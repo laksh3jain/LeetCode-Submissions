@@ -1,6 +1,6 @@
 class Solution {
     public String removeOuterParentheses(String s) {
-        StringBuilder str = new StringBuilder();
+        StringBuilder str = new StringBuilder("");
         int flag = 0;
         int len = s.length();
         for (int i = 0; i < len; i++) {
