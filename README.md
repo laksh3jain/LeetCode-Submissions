@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0020-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0344-reverse-string) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/1021-remove-outermost-parentheses) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/1021-remove-outermost-parentheses) |
 ## Newton's Method
 |  |
