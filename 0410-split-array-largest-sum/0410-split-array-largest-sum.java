@@ -15,7 +15,6 @@ class Solution {
                     count++;
                 }
             }
-            System.out.println("(" + low + ", " + high + ") " + mid + ": " + count);
             if (count <= k) {
                 ans = mid;
                 high = mid - 1;
