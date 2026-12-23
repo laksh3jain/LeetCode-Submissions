@@ -1,10 +1,5 @@
 class Solution {
     public double findMedianSortedArrays(int[] nums1, int[] nums2) {
-        if (nums1.length > nums2.length) {
-            int[] temp = nums2;
-            nums2 = nums1;
-            nums1 = temp;
-        }
         int len1 = nums1.length, len2 = nums2.length;
         int l = (len1 + len2 + 1) / 2;
         int low1 = Math.max(0, l - len2), high1 = Math.min(len1, l);
