@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
 | [2485-find-the-pivot-integer](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/2485-find-the-pivot-integer) |
 ## Hash Table
 |  |
@@ -224,4 +225,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0069-sqrtx) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
