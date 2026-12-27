@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0069-sqrtx) |
 | [0319-bulb-switcher](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
 | [2485-find-the-pivot-integer](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/2485-find-the-pivot-integer) |
+| [3894-traffic-signal-color](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/laksh3jain/LeetCode-Submissions/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
